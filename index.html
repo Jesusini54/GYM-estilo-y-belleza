@@ -1,0 +1,682 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CAD Estilo y Belleza – Gimnasio Sincelejo</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;600;700&family=Barlow:wght@300;400;500&display=swap" rel="stylesheet"/>
+
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet"/>
+
+  <!-- Estilos personalizados (archivo separado) -->
+  <link rel="stylesheet" href="/style.css"/>
+</head>
+<body>
+
+  <!-- =============================================
+       NAVBAR – Fija, con blur, nunca solapa el hero
+  ============================================= -->
+  <nav id="navbar">
+    <div class="container">
+      <div class="d-flex justify-content-between align-items-center">
+
+        <!-- Logo PNG del gym como enlace al hero -->
+        <a href="#hero" aria-label="Inicio">
+          <img src="/img/Logo.png" alt="CAD Estilo y Belleza" class="navbar-logo-img"/>
+        </a>
+
+        <!-- Botón hamburguesa mobile -->
+        <button class="navbar-toggler d-lg-none" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navMenu"
+                aria-label="Abrir menú de navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <!-- Menú -->
+        <div class="collapse navbar-collapse d-lg-flex justify-content-end" id="navMenu">
+          <div class="d-flex flex-column flex-lg-row gap-1 mt-3 mt-lg-0">
+            <a href="#sobre-nosotros" class="nav-link-custom">Nosotros</a>
+            <a href="#servicios"      class="nav-link-custom">Servicios</a>
+            <a href="#horarios"       class="nav-link-custom">Horarios</a>
+            <a href="#precios"        class="nav-link-custom">Precios</a>
+            <a href="#coaches"        class="nav-link-custom">Coaches</a>
+            <a href="#contacto"       class="nav-link-custom">Contacto</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </nav>
+
+  <!-- =============================================
+       HERO – padding-top en CSS compensa navbar
+  ============================================= -->
+  <section id="hero">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-8">
+
+          <span class="hero-eyebrow fade-up">Centro de Acondicionamiento Físico </span>
+
+          <h1 class="hero-title fade-up">
+            SUPERA<br>TUS <span>LÍMITES</span>
+          </h1>
+
+          <div class="d-flex align-items-center gap-3 my-3 fade-up">
+            <div style="width:60px; height:2px; background:var(--blue-light);"></div>
+            <span style="font-family:var(--font-sub); font-size:0.78rem; letter-spacing:3px; color:var(--gray-text); text-transform:uppercase;">
+              CAD Estilo y Belleza
+            </span>
+          </div>
+
+          <p class="hero-desc fade-up">
+            Tu gimnasio de confianza con entrenadores certificados, equipos de alta calidad y clases grupales para todos los niveles. Tu transformación comienza aquí.
+          </p>
+
+          <div class="d-flex gap-3 mt-4 flex-wrap fade-up">
+            <a href="#precios"   class="btn-primary-cad">Ver Planes</a>
+            <a href="#servicios" class="btn-outline-cad">Nuestros Servicios</a>
+          </div>
+
+          <div class="hero-stats fade-up">
+            <div>
+              <div class="hero-stat-num" data-counter="1700" data-suffix="+">1700+</div>
+              <div class="hero-stat-label">Seguidores</div>
+            </div>
+            <div class="hero-stat-divider"></div>
+            <div>
+              <div class="hero-stat-num">4</div>
+              <div class="hero-stat-label">Coaches</div>
+            </div>
+            <div class="hero-stat-divider"></div>
+            <div>
+              <div class="hero-stat-num">6AM</div>
+              <div class="hero-stat-label">Apertura</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <i class="bi bi-chevron-down" style="color:var(--blue-glow);"></i>
+    </div>
+  </section>
+
+  <!-- =============================================
+       SOBRE NOSOTROS
+  ============================================= -->
+  <section id="sobre-nosotros">
+    <div class="container">
+      <div class="row align-items-center g-5">
+
+        <div class="col-lg-6">
+          <p class="section-subtitle reveal">Quienes somos</p>
+          <span class="accent-line"></span>
+          <h2 class="section-title text-start reveal" style="font-size:clamp(2rem,5vw,3.5rem);">
+            UN GYM HECHO<br><span class="text-accent">PARA TI</span>
+          </h2>
+          <p class="mt-3 reveal" style="color:var(--gray-text); line-height:1.9; font-size:0.95rem;">
+            En CAD Estilo y Belleza llevamos años ayudando a nuestra comunidad a alcanzar sus metas de salud y bienestar. Contamos con equipos modernos, zonas amplias y un equipo de entrenadores certificados que te guiarán en cada paso.
+          </p>
+
+          <div class="mt-4">
+            <div class="value-card reveal reveal-delay-1">
+              <h5><i class="bi bi-lightning-charge-fill me-2"></i>Entrenamiento Personalizado</h5>
+              <p>Planes diseñados según tus objetivos y condición física actual.</p>
+            </div>
+            <div class="value-card reveal reveal-delay-2">
+              <h5><i class="bi bi-people-fill me-2"></i>Comunidad Activa</h5>
+              <p>Únete a una familia fitness que te motiva a superarte cada día.</p>
+            </div>
+            <div class="value-card reveal reveal-delay-3">
+              <h5><i class="bi bi-trophy-fill me-2"></i>Resultados Reales</h5>
+              <p>Metodologías probadas que generan cambios visibles en tu cuerpo.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6 reveal">
+          <div class="about-visual">
+            <div class="about-box-main">
+              <span class="about-big-text">CAD</span>
+            </div>
+            <div class="about-box-accent"></div>
+            <div class="about-badge">EST. 2020</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       SERVICIOS
+  ============================================= -->
+  <section id="servicios">
+    <div class="container">
+
+      <p class="section-subtitle reveal">Lo que ofrecemos</p>
+      <span class="accent-line"></span>
+      <h2 class="section-title reveal">NUESTROS SERVICIOS</h2>
+      <p class="text-center mt-2 mb-5 reveal" style="color:var(--gray-text); font-size:0.9rem; letter-spacing:1px;">
+        Encuentra la actividad perfecta para tu cuerpo y estilo de vida
+      </p>
+
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-4 reveal reveal-delay-1">
+          <div class="service-card">
+            <i class="bi bi-bar-chart-fill service-icon"></i>
+            <h4>Musculación</h4>
+            <p>Zona de pesas amplia y equipada con máquinas modernas para todo tipo de entrenamiento de fuerza e hipertrofia.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal reveal-delay-2">
+          <div class="service-card">
+            <i class="bi bi-heart-pulse-fill service-icon"></i>
+            <h4>Cardio Hit</h4>
+            <p>Clases de alta intensidad para quemar calorías, mejorar la resistencia cardiovascular y aumentar tu energía.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal reveal-delay-3">
+          <div class="service-card">
+            <i class="bi bi-music-note-beamed service-icon"></i>
+            <h4>Zumba</h4>
+            <p>Baila y quema calorías al ritmo de la música latina. Una clase divertida para todos los niveles.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal reveal-delay-1">
+          <div class="service-card">
+            <i class="bi bi-fire service-icon"></i>
+            <h4>Glúteos</h4>
+            <p>Rutinas específicas para fortalecer, tonificar y dar forma a glúteos y piernas con técnicas de alto impacto.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal reveal-delay-2">
+          <div class="service-card">
+            <i class="bi bi-person-arms-up service-icon"></i>
+            <h4>Funcional</h4>
+            <p>Entrenamiento basado en movimientos naturales del cuerpo para mejorar la fuerza, coordinación y flexibilidad.</p>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-4 reveal reveal-delay-3">
+          <div class="service-card">
+            <i class="bi bi-clipboard2-pulse-fill service-icon"></i>
+            <h4>Personalizado</h4>
+            <p>Plan de entrenamiento 100% diseñado para ti, con seguimiento continuo de un coach certificado.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =============================================
+       HORARIOS
+  ============================================= -->
+  <section id="horarios">
+    <div class="container">
+
+      <p class="section-subtitle reveal">Planifica tu semana</p>
+      <span class="accent-line"></span>
+      <h2 class="section-title reveal">CLASES GRUPALES</h2>
+      <p class="text-center mt-2 mb-5 reveal" style="color:var(--gray-text); font-size:0.9rem; letter-spacing:1px;">
+        Sesiones disponibles de lunes a sábado · Mañana 6:00 AM · Noche 7:15 PM
+      </p>
+
+      <div class="table-responsive reveal">
+        <table class="schedule-table">
+          <thead>
+            <tr>
+              <th>Hora</th><th>Lunes</th><th>Martes</th><th>Miércoles</th>
+              <th>Jueves</th><th>Viernes</th><th>Sábado</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="color:var(--blue-glow); font-weight:700; font-family:var(--font-sub); letter-spacing:1px;">6:00 AM</td>
+              <td><span class="class-badge badge-funcional">Cardio/Funcional</span></td>
+              <td><span class="class-badge badge-cuadricep">Cuádriceps</span></td>
+              <td><span class="class-badge badge-tren">Tren Superior</span></td>
+              <td><span class="class-badge badge-funcional">Funcional</span></td>
+              <td><span class="class-badge badge-gluteos">Glúteos</span></td>
+              <td style="color:#444;">–</td>
+            </tr>
+            <tr>
+              <td style="color:var(--blue-glow); font-weight:700; font-family:var(--font-sub); letter-spacing:1px;">7:15 PM</td>
+              <td style="color:#444;">–</td>
+              <td><span class="class-badge badge-zumba">Zumba</span></td>
+              <td><span class="class-badge badge-gluteos">Glúteos</span></td>
+              <td><span class="class-badge badge-cardio">Cardio HIT</span></td>
+              <td><span class="class-badge badge-zumba">Zumba</span></td>
+              <td><span class="class-badge badge-funcional">Funcional</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="text-center mt-3 reveal" style="color:#444; font-size:0.78rem; letter-spacing:1px; font-family:var(--font-sub);">
+        <i class="bi bi-info-circle me-1" style="color:var(--blue-light);"></i>
+        Los horarios pueden variar. Consulta con el equipo para confirmación.
+      </p>
+
+    </div>
+  </section>
+
+  <!-- =============================================
+       PRECIOS
+  ============================================= -->
+  <section id="precios">
+    <div class="container">
+
+      <p class="section-subtitle reveal">Sin sorpresas</p>
+      <span class="accent-line"></span>
+      <h2 class="section-title reveal">PLANES Y PRECIOS</h2>
+      <p class="text-center mt-2 mb-5 reveal" style="color:var(--gray-text); font-size:0.9rem; letter-spacing:1px;">
+        Precios 2026 · Valores en pesos colombianos
+      </p>
+
+      <div class="row g-4 justify-content-center">
+
+        <div class="col-sm-6 col-lg-3 reveal reveal-delay-1">
+          <div class="price-card">
+            <div class="price-label">Día</div>
+            <div><span class="price-currency">$</span><span class="price-amount">5.000</span></div>
+            <div class="price-period">Por día</div>
+            <div class="price-divider"></div>
+            <ul class="price-features p-0 mb-3">
+              <li><i class="bi bi-check2"></i>Acceso completo al gym</li>
+              <li><i class="bi bi-check2"></i>Zona de pesas</li>
+              <li><i class="bi bi-check2"></i>Zona cardiovascular</li>
+              <li><i class="bi bi-x" style="color:#333;"></i>Clases grupales</li>
+            </ul>
+            <a href="#contacto" class="btn-outline-cad d-block text-center">Inscribirme</a>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-3 reveal reveal-delay-2">
+          <div class="price-card">
+            <div class="price-label">Semana</div>
+            <div><span class="price-currency">$</span><span class="price-amount">20.000</span></div>
+            <div class="price-period">Por semana</div>
+            <div class="price-divider"></div>
+            <ul class="price-features p-0 mb-3">
+              <li><i class="bi bi-check2"></i>Acceso completo al gym</li>
+              <li><i class="bi bi-check2"></i>Zona de pesas</li>
+              <li><i class="bi bi-check2"></i>Zona cardiovascular</li>
+              <li><i class="bi bi-check2"></i>1 clase grupal</li>
+            </ul>
+            <a href="#contacto" class="btn-outline-cad d-block text-center">Inscribirme</a>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-3 reveal reveal-delay-3">
+          <div class="price-card featured">
+            <div class="featured-badge">Más Popular</div>
+            <div class="price-label">Quincena</div>
+            <div><span class="price-currency">$</span><span class="price-amount">25.000</span></div>
+            <div class="price-period">Por 15 días</div>
+            <div class="price-divider"></div>
+            <ul class="price-features p-0 mb-3">
+              <li><i class="bi bi-check2"></i>Acceso completo al gym</li>
+              <li><i class="bi bi-check2"></i>Zona de pesas</li>
+              <li><i class="bi bi-check2"></i>Zona cardiovascular</li>
+              <li><i class="bi bi-check2"></i>Clases grupales</li>
+            </ul>
+            <a href="#contacto" class="btn-primary-cad d-block text-center">Inscribirme</a>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-3 reveal reveal-delay-4">
+          <div class="price-card">
+            <div class="price-label">Mensual</div>
+            <div><span class="price-currency">$</span><span class="price-amount">45.000</span></div>
+            <div class="price-period">Por mes</div>
+            <div class="price-divider"></div>
+            <ul class="price-features p-0 mb-3">
+              <li><i class="bi bi-check2"></i>Acceso completo al gym</li>
+              <li><i class="bi bi-check2"></i>Zona de pesas</li>
+              <li><i class="bi bi-check2"></i>Zona cardiovascular</li>
+              <li><i class="bi bi-check2"></i>Clases grupales ilimitadas</li>
+            </ul>
+            <a href="#contacto" class="btn-outline-cad d-block text-center">Inscribirme</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       CTA BANNER
+  ============================================= -->
+  <section id="cta-banner">
+    <div class="container">
+      <h2 class="reveal">LISTO PARA <span class="text-accent">TRANSFORMARTE?</span></h2>
+      <p class="mt-3 reveal">Tu mejor versión te está esperando</p>
+      <a href="https://wa.me/573000000000" target="_blank" class="btn-primary-cad reveal" style="margin-top:0.5rem;">
+        <i class="bi bi-whatsapp me-2"></i>Contáctanos por WhatsApp
+      </a>
+    </div>
+  </section>
+
+  <!-- =============================================
+       COACHES
+  ============================================= -->
+  <section id="coaches">
+    <div class="container">
+
+      <p class="section-subtitle reveal">Nuestro equipo</p>
+      <span class="accent-line"></span>
+      <h2 class="section-title reveal">LOS COACHES</h2>
+      <p class="text-center mt-2 mb-5 reveal" style="color:var(--gray-text); font-size:0.9rem; letter-spacing:1px;">
+        Profesionales certificados dedicados a tu progreso
+      </p>
+
+      <div class="row g-4">
+        <div class="col-6 col-lg-3 reveal reveal-delay-1">
+          <div class="coach-card">
+            <div class="coach-avatar"><i class="bi bi-person-fill" ></i></div>
+            <div class="coach-name">Entrenador Marlon</div>
+            <div class="coach-role">Musculación & Funcional</div>
+            <p class="coach-desc">Especialista en hipertrofia y entrenamiento funcional. Más de 5 años formando atletas.</p>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3 reveal reveal-delay-2">
+          <div class="coach-card">
+            <div class="coach-avatar"><i class="bi bi-person-fill"></i></div>
+            <div class="coach-name">Entrenador Luis</div>
+            <div class="coach-role">Cardio & HIIT</div>
+            <p class="coach-desc">Experto en entrenamiento cardiovascular de alta intensidad y pérdida de peso.</p>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3 reveal reveal-delay-3">
+          <div class="coach-card">
+            <div class="coach-avatar"><i class="bi bi-person-fill"></i></div>
+            <div class="coach-name">Coach Bruklyn</div>
+            <div class="coach-role">Personalizado & Nutrición</div>
+            <p class="coach-desc">Planes individualizados con enfoque integral en entrenamiento y hábitos saludables.</p>
+          </div>
+        </div>
+        <div class="col-6 col-lg-3 reveal reveal-delay-4">
+          <div class="coach-card">
+            <div class="coach-avatar"><i class="bi bi-person-fill"></i></div>
+            <div class="coach-name">Entrenadora clases grupales Juliana</div>
+            <div class="coach-role">Zumba & Glúteos</div>
+            <p class="coach-desc">Instructora certificada en Zumba y especialista en rutinas de cuerpo inferior.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =============================================
+       TESTIMONIOS
+  ============================================= -->
+  <section id="testimonios">
+    <div class="container">
+
+      <p class="section-subtitle reveal">Lo que dicen de nosotros</p>
+      <span class="accent-line"></span>
+      <h2 class="section-title reveal">TESTIMONIOS</h2>
+      <p class="text-center mt-2 mb-5 reveal" style="color:var(--gray-text); font-size:0.9rem; letter-spacing:1px;">
+        La satisfacción de nuestros miembros es nuestra mayor recompensa
+      </p>
+
+      <div class="row g-4">
+        <div class="col-md-4 reveal reveal-delay-1">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">Llevo 6 meses en CAD y los resultados han sido increíbles. Los coaches te motivan constantemente y el ambiente es muy agradable.</p>
+            <div class="testimonial-author">— María G.</div>
+          </div>
+        </div>
+        <div class="col-md-4 reveal reveal-delay-2">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">Las clases de Zumba son increíbles, la profesora es muy buena y se aprende rápido. Vine a hacer ejercicio y encontré una familia.</p>
+            <div class="testimonial-author">— Carlos R.</div>
+          </div>
+        </div>
+        <div class="col-md-4 reveal reveal-delay-3">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">Excelente gimnasio, súper bien equipado. Los precios son muy accesibles para la calidad del servicio que ofrecen. 100% recomendado.</p>
+            <div class="testimonial-author">— Valentina M.</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- =============================================
+       CONTACTO
+  ============================================= -->
+  <section id="contacto">
+    <div class="container">
+
+      <p class="section-subtitle reveal">Estamos aquí para ti</p>
+      <span class="accent-line"></span>
+      <h2 class="section-title reveal">CONTÁCTANOS</h2>
+      <p class="text-center mt-2 mb-5 reveal" style="color:var(--gray-text); font-size:0.9rem; letter-spacing:1px;">
+        Escríbenos, visítanos o síguenos en redes sociales
+      </p>
+
+      <div class="row g-5">
+
+        <div class="col-lg-5 reveal">
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="bi bi-geo-alt-fill"></i></div>
+            <div>
+              <h6>Ubicación</h6>
+              <p>Cúcuta, Norte de Santander – Colombia</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="bi bi-clock-fill"></i></div>
+            <div>
+              <h6>Horario de Apertura</h6>
+              <p>Lunes a Viernes: 6:00 AM – 9:00 PM<br>Sábados: 7:00 AM – 2:00 PM</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="bi bi-instagram"></i></div>
+            <div>
+              <h6>Instagram</h6>
+              <p>
+                <a href="https://instagram.com/cadstiloybelleza2" target="_blank"
+                   style="color:var(--blue-glow); text-decoration:none; font-family:var(--font-sub); font-size:0.85rem; letter-spacing:1px;">
+                  @cadstiloybelleza2 →
+                </a>
+              </p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="bi bi-facebook"></i></div>
+            <div>
+              <h6>Facebook</h6>
+              <p>
+                <a href="https://www.facebook.com/people/Cad-Estiloybelleza-Gimnasio/100063681398430/"
+                   target="_blank"
+                   style="color:var(--blue-glow); text-decoration:none; font-family:var(--font-sub); font-size:0.85rem; letter-spacing:1px;">
+                  Cad Estiloybelleza Gimnasio →
+                </a>
+              </p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="bi bi-whatsapp"></i></div>
+            <div>
+              <h6>WhatsApp</h6>
+              <!-- ⚠️ Reemplaza el número con el real del gym -->
+              <p>
+                <a href="https://wa.me/573000000000" target="_blank"
+                   style="color:var(--blue-glow); text-decoration:none; font-family:var(--font-sub); font-size:0.85rem; letter-spacing:1px;">
+                  Escribir ahora →
+                </a>
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="col-lg-7 reveal reveal-delay-2">
+          <div id="contactForm">
+
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label-dark">Nombre</label>
+                <input type="text" class="form-control-dark" placeholder="Tu nombre"/>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label-dark">Teléfono</label>
+                <input type="tel" class="form-control-dark" placeholder="Tu teléfono"/>
+              </div>
+            </div>
+
+            <div class="mt-3">
+              <label class="form-label-dark">Correo electrónico</label>
+              <input type="email" class="form-control-dark" placeholder="tu@correo.com"/>
+            </div>
+
+            <div class="mt-3">
+              <label class="form-label-dark">Plan de interés</label>
+              <select class="form-control-dark" style="cursor:pointer;">
+                <option value="" disabled selected>Selecciona un plan</option>
+                <option>Plan Día – $5.000</option>
+                <option>Plan Semana – $20.000</option>
+                <option>Plan Quincena – $25.000</option>
+                <option>Plan Mensual – $45.000</option>
+                <option>Entrenamiento Personalizado</option>
+              </select>
+            </div>
+
+            <div class="mt-3">
+              <label class="form-label-dark">Mensaje</label>
+              <textarea class="form-control-dark" rows="4"
+                        placeholder="¿Tienes alguna pregunta?"></textarea>
+            </div>
+
+            <div class="mt-4">
+              <button type="button"
+                      style="width:100%; text-align:center; cursor:pointer; display:block;"
+                      class="btn-primary-cad"
+                      onclick="handleFormSubmit()">
+                <i class="bi bi-send-fill me-2"></i>Enviar Mensaje
+              </button>
+            </div>
+
+            <div id="formSuccess" class="mt-3 text-center" style="display:none;">
+              <p style="color:var(--blue-glow); font-family:var(--font-sub); letter-spacing:2px; font-size:0.9rem;">
+                <i class="bi bi-check-circle-fill me-2"></i>Mensaje enviado! Te contactaremos pronto.
+              </p>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =============================================
+       FOOTER
+  ============================================= -->
+  <footer id="footer">
+    <div class="container">
+      <div class="row g-4">
+
+        <div class="col-lg-4">
+          <img src="/img/Logo.png" alt="CAD Estilo y Belleza" class="footer-logo-img"/>
+          <div class="footer-tagline">Superando tus límites · Cúcuta, Norte de Santander</div>
+          <p class="mt-3" style="font-size:0.85rem; color:#444; line-height:1.8;">
+            Centro de Acondicionamiento Deportivo comprometido con tu salud, bienestar y transformación física.
+          </p>
+          <div class="social-links mt-3">
+            <a href="https://instagram.com/cadstiloybelleza2" target="_blank" title="Instagram">
+              <i class="bi bi-instagram"></i>
+            </a>
+            <a href="https://www.facebook.com/people/Cad-Estiloybelleza-Gimnasio/100063681398430/"
+               target="_blank" title="Facebook">
+              <i class="bi bi-facebook"></i>
+            </a>
+            <a href="https://wa.me/573000000000" target="_blank" title="WhatsApp">
+              <i class="bi bi-whatsapp"></i>
+            </a>
+            <a href="https://www.tiktok.com/@cadstiloybelleza2" target="_blank" title="TikTok">
+              <i class="bi bi-tiktok"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="col-sm-6 col-lg-2 offset-lg-1">
+          <div class="footer-heading">Navegación</div>
+          <nav class="footer-nav">
+            <a href="#sobre-nosotros">Nosotros</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#horarios">Horarios</a>
+            <a href="#precios">Precios</a>
+            <a href="#coaches">Coaches</a>
+            <a href="#contacto">Contacto</a>
+          </nav>
+        </div>
+
+        <div class="col-sm-6 col-lg-2">
+          <div class="footer-heading">Servicios</div>
+          <nav class="footer-nav">
+            <a href="#servicios">Musculación</a>
+            <a href="#servicios">Zumba</a>
+            <a href="#servicios">Cardio HIT</a>
+            <a href="#servicios">Glúteos</a>
+            <a href="#servicios">Funcional</a>
+            <a href="#servicios">Personalizado</a>
+          </nav>
+        </div>
+
+        <div class="col-sm-6 col-lg-2">
+          <div class="footer-heading">Planes</div>
+          <nav class="footer-nav">
+            <a href="#precios">Plan Día · $5.000</a>
+            <a href="#precios">Plan Semana · $20.000</a>
+            <a href="#precios">Plan Quincena · $25.000</a>
+            <a href="#precios">Plan Mes · $45.000</a>
+          </nav>
+        </div>
+
+      </div>
+
+      <div class="footer-copy">
+        © 2026 CAD Estilo y Belleza Gimnasio – Todos los derechos reservados
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Botón flotante WhatsApp -->
+  <a id="whatsapp-float" href="https://wa.me/573000000000" target="_blank" title="WhatsApp">
+    <i class="bi bi-whatsapp"></i>
+  </a>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- JS personalizado -->
+  <script src="/script.js"></script>
+
+</body>
+</html>
